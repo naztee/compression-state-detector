@@ -7,7 +7,7 @@
   "inventory_source": "COINGECKO_DERIVATIVES_VENUE_STATUS_UNCONFIRMED",
   "identity_source_warning": null,
   "batch_limit_note": "Bounded daily batch; prioritizes $1M\u2013$20M, then least-recently scanned within each priority tier. Not complete daily coverage.",
-  "time": "2026-12-02T23:14:46.552584+00:00",
+  "time": "2026-12-04T02:27:02.014212+00:00",
   "contracts": 519,
   "unverified": 0,
   "verified": 519,
